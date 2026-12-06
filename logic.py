@@ -1,3 +1,4 @@
+
 from assets import words, arts
 from hp_calc import damage
 from Stages import *
@@ -6,7 +7,13 @@ import os
 import time
 
 
-os.system("clear")
+def clear_screen():
+    if os.name == "nt":
+        os.system("cls")
+    else:
+        os.system("clear")
+
+clear_screen()
 
 """ 
 FUNCTIONS SECTION:
@@ -155,11 +162,7 @@ while enemy_hp - points > 0:
 
     result = get_result(list_word_letters)
     print_result(result)
-    result = get_result(list_word_letters)
-    print_result(result)
 
-    if result in word_list:
-        points += damage(get_points(result), len(result))
     if result in word_list:
         points += damage(get_points(result), len(result))
 
@@ -169,12 +172,12 @@ while enemy_hp - points > 0:
     dmg = 0
     if my_hp - dmg <= 0:
         os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=40
 points = 0
@@ -194,11 +197,7 @@ while enemy_hp - points > 0:
 
     result = get_result(list_word_letters)
     print_result(result)
-    result = get_result(list_word_letters)
-    print_result(result)
 
-    if result in word_list:
-        points += damage(get_points(result), len(result))
     if result in word_list:
         points += damage(get_points(result), len(result))
 
@@ -207,13 +206,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=50
 points = 0
@@ -242,15 +240,15 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 points = 0
-my_hp += 100
+my_hp += 180
 enemy, enemy_hp, enemy_dmg, sprite = get_boss("Stage1")
 while enemy_hp - points > 0:
     print("\t \t \t Stage 1 BOSS")
@@ -275,12 +273,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
-
-    os.system("clear")
+    
+    clear_screen()
 
 # STAGE 2
 points = 0
@@ -309,12 +307,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=40
 points = 0
@@ -343,12 +341,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=50
 points = 0
@@ -377,15 +375,15 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 points = 0
-my_hp += 150
+my_hp += 230
 enemy, enemy_hp, enemy_dmg, sprite = get_boss("Stage2")
 while enemy_hp - points > 0:
     print("\t \t \t Stage 2 BOSS")
@@ -410,12 +408,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # STAGE 3
 points = 0
@@ -444,12 +442,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=40
 points = 0
@@ -478,12 +476,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=50
 points = 0
@@ -512,15 +510,15 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 points = 0
-my_hp += 200
+my_hp += 250
 enemy, enemy_hp, enemy_dmg, sprite = get_boss("Stage3")
 while enemy_hp - points > 0:
     print("\t \t \t Stage 3 BOSS")
@@ -545,12 +543,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 # STAGE 4
 points = 0
 my_hp += 50
@@ -578,12 +576,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=40
 points = 0
@@ -612,12 +610,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 # enemy_hp +=50
 points = 0
@@ -646,15 +644,15 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 points = 0
-my_hp += 250
+my_hp += 280
 enemy, enemy_hp, enemy_dmg, sprite = get_boss("Stage4")
 while enemy_hp - points > 0:
     print("\t \t Stage 4: The Final BOSS")
@@ -670,11 +668,7 @@ while enemy_hp - points > 0:
 
     result = get_result(list_word_letters)
     print_result(result)
-    result = get_result(list_word_letters)
-    print_result(result)
 
-    if result in word_list:
-        points += damage(get_points(result), len(result))
     if result in word_list:
         points += damage(get_points(result), len(result))
 
@@ -683,12 +677,12 @@ while enemy_hp - points > 0:
     my_hp -= dmg
     dmg = 0
     if my_hp - dmg <= 0:
-        os.system("clear")
+        clear_screen()
         arts.lose_ascii()
         input("Say your last words!\n")
         exit(f"\n \t ~me, 2026")
 
-    os.system("clear")
+    clear_screen()
 
 
 arts.win_ascii()
