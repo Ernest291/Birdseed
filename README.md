@@ -6,8 +6,3 @@ To play the game, simply use the following commands:
 git pull origin main https://github.com/Ernest291/Birdseed.git\
 cd Birdseed \
 python logic.py
-```
-```
-```
-
-```
