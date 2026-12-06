@@ -3,6 +3,6 @@ Birdseed is a game about forming words to fight enemies.
 To play the game, simply use the following commands:
 
 ```bash 
-git clone origin main https://github.com/Ernest291/Birdseed.git\
+git clone https://github.com/Ernest291/Birdseed.git\
 cd Birdseed \
 python logic.py
